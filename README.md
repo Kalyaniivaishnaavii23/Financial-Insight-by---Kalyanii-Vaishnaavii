@@ -1,0 +1,1 @@
+Financial Insight is a Power BI dashboard designed to provide a comprehensive view of business financial performance. The report visualizes key financial metrics such as sales, profit, manufacturing costs, cost of goods sold (COGS), and performance across countries, segments, products, and time periods.
